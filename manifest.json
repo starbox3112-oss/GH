@@ -1,0 +1,10 @@
+{
+  "name": "金福華經營看板",
+  "short_name": "金福華看板",
+  "lang": "zh-Hant-TW",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#edf2f8",
+  "theme_color": "#112545",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
